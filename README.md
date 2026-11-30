@@ -1,12 +1,4 @@
-# Git Mastery Lab
+## Branching Practice
 
-My journey to becoming a Git and GitHub expert.
-
-## Skills
-
-- Git fundamentals
-- Branching
-- Merging
-- Rebasing
-- Pull Requests
-- GitHub Actions
+I am learning professional Git branching.
+Feature development happens in separate branches.

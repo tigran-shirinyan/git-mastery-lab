@@ -1,1 +1,1 @@
-Application owner: John
+Application owner: Sarah
